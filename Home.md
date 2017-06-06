@@ -1,7 +1,7 @@
 # Excercises which I had to make in recruitment process to one company.
 
 ## Predica.BingPhotoOfTheDay
-Console app to download photo of the day from Bing and set it to walpaper.
+Console app to download photo of the day from Bing and set it as walpaper.
 
 ## Predica.CitiesTemperatures
 Console app to download temperatures of 50 cities and display it.
