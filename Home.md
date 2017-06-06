@@ -1,6 +1,6 @@
 # Excercises which I had to make in recruitment process to one company.
 
-## Predica.BingPhotoOfTheDay
+## [Predica.BingPhotoOfTheDay](https://github.com/MarcinSzyszka/PredicaExercices/tree/master/Predica.BingPhotoOfTheDay)
 Console app to download photo of the day from Bing and set it as walpaper.
 
 ## Predica.CitiesTemperatures
